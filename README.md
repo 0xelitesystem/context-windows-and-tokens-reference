@@ -4,11 +4,15 @@ A language model reads and writes in tokens, which are chunks of text roughly th
 
 ## What is inside
 
-- `01-what-a-token-is.md` how text becomes tokens and rough conversions
-- `02-what-the-context-window-is.md` what the window includes and what it does not carry between calls
-- `03-cost-and-latency.md` how tokens map to money and speed
-- `04-what-happens-when-you-exceed-it.md` truncation, errors, and lost instructions
-- `05-managing-the-window.md` keeping inputs within budget without losing what matters
+- [01-what-a-token-is.md](01-what-a-token-is.md) how text becomes tokens and rough conversions
+- [02-what-the-context-window-is.md](02-what-the-context-window-is.md) what the window includes and what it does not carry between calls
+- [03-cost-and-latency.md](03-cost-and-latency.md) how tokens map to money and speed
+- [04-what-happens-when-you-exceed-it.md](04-what-happens-when-you-exceed-it.md) truncation, errors, and lost instructions
+- [05-managing-the-window.md](05-managing-the-window.md) keeping inputs within budget without losing what matters
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
 
 ## License
 
